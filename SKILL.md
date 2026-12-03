@@ -1,52 +1,52 @@
 ---
 name: local-business-showcase
-description: Yerel bir işletme (tatlıcı, kafe, kasap, butik, berber) için Doğu'nun imza tarzında tek dosyalık site yapar: kaydırmalı ürün vitrini, WhatsApp siparişi, haritalı koyu footer.
+description: Builds a one-file showcase website for a local business (bakery, café, butcher, boutique, barber): a swipeable product stage, WhatsApp ordering and a dark footer with a map.
 ---
 
 # Local business showcase
 
-Doğu Emir Kaya'nın işletmelere sattığı sitelerin ortak tarzı; tatlıcı, shake bar, kasap ve berber sitelerinde oturdu. Kullanıcı "bu tarzda yap", "benim tarzımda", "X işletmesine site yap" dediğinde kullan. Dil: işletmenin dili (çoğunlukla Türkçe, yurt dışındaki işletmelerde o ülkenin dili).
+The shared style of the websites Doğu Emir Kaya builds and sells to local businesses; it took shape on sites for a dessert shop, a shake bar, a butcher and a barber. Use it when the user says "make it in this style", "in my style" or "build a site for business X". Write the site in the business's own language (usually Turkish; for businesses abroad, the language of that country).
 
-## Tarzın imzası (hepsi zorunlu)
+## The signature (all required)
 
-1. **Tek güçlü sahne (hero = vitrin).** Ekranı tam kaplar (100svh). Ortada ürün: kesik (arka planı silinmiş) ürün görseli; ürün yoksa eğik, yuvarlak köşeli fotoğraf kartı. Kaydırarak, oklarla, klavyeyle ve küçük yuvarlak resimlerle ürün değişir.
-2. **Her ürün kendi renk dünyası.** Ürün değişince arka plan gradyanı, vurgu rengi ve butonların rengi birlikte değişir (CSS değişkenleri + GSAP ile 0.9 sn geçiş).
-3. **Arkada dev kelime.** Ürünü anlatan tek kelime (HÜNKAR, FADE, KAKAO), %8–10 opaklıkta, ürün değişince yana kayarak yenilenir.
-4. **Süzülen nesneler.** Ürünle ilgili 6 küçük SVG (fıstık, şerbet damlası, makas, alev…), ürünün çevresinde yüzde konumlu, yavaşça süzülür; ürün değişince saçılıp yeniden toplanır. Emoji değil, elle çizilmiş SVG.
-5. **Sol: başlık bloğu.** Sayaç (01 — 06), kategori, 2 satırlık italik serif başlık (satır satır maskeli giriş), kısa açıklama, fiyat (varsa), "Sipariş ver" + "Sıradaki" butonları.
-6. **Sağ: sipariş paneli (cam).** Adet/miktar, seçenekler, tahmini tutar ve **hazır yazılmış WhatsApp mesajı** (`wa.me/NUMARA?text=`). Sepet ve ödeme yok; sipariş/randevu her zaman WhatsApp'tan.
-7. **Tek "vay be" anı.** Vitrinden sonraki ilk bölümde, işletmeye özgü bir kaydırma sahnesi: sayfa sabitlenir, kaydırdıkça bir şey kurulur (yufka katları, etin porsiyonlanması, kesimin adımları). Sayfada en fazla 1–2 böyle sahne.
-8. **Ürün/hizmet listesi.** Eşit kart ızgarası yerine dikkat çeken bir düzen (sekmeli renkli kartlar, menü panosu ya da reels duvarı). Karta tıklayınca vitrin o ürüne geçer.
-9. **Hikâye + gerçek rakamlar.** Büyük serif başlık, kısa paragraf, 3 rakam (yalnızca kaynağı olan: kuruluş yılı, Google puanı, takipçi), içi boş harflerle akan dev yazı şeridi.
-10. **Koyu footer.** Solda adres, telefon (tıklayınca kopyalanır), Instagram, Google puanı ve butonlar; sağda OpenStreetMap haritası (koyu filtreli), ortasında logolu/profil fotoğraflı pin ve nabız halkası; en altta tüm genişliği kaplayan dev marka yazısı.
-11. **Mobil.** Ürün üstte, metin altta; panel gizlenir, ekranın altında sabit "Sipariş ver" çubuğu çıkar; yatay kaydırma sahneleri elle kaydırılan kartlara döner.
+1. **One strong stage (hero = showcase).** It fills the screen (100svh). The product sits in the middle: a cut-out product image (background removed); if there is none, a tilted, rounded photo card. The product changes by swiping, with arrow buttons, with the keyboard and with small round thumbnails.
+2. **Each product has its own colour world.** When the product changes, the background gradient, the accent colour and the button colours change together (CSS variables + a 0.9 s GSAP transition).
+3. **A giant word behind it.** One word that describes the product (e.g. CROWN, FADE, COCOA) at 8–10 % opacity; it slides out and back in when the product changes.
+4. **Floating objects.** Six small SVGs tied to the product (pistachios, syrup drops, scissors, flames…), placed in percentages around the product and drifting slowly; they scatter and gather again when the product changes. Hand-drawn SVG, never emoji.
+5. **Left: the title block.** A counter (01 — 06), the category, a two-line italic serif title (each line revealed through a mask), a short description, the price (if known), and "Order" + "Next" buttons.
+6. **Right: the order panel (glass).** Quantity, options, an estimated total and a **pre-written WhatsApp message** (`wa.me/NUMBER?text=`). No cart and no payment: orders and bookings always go through WhatsApp.
+7. **One "wow" moment.** In the first section after the stage, a scroll scene specific to the business: the section pins and something is built as you scroll (layers of pastry, a cut of meat being portioned, the steps of a haircut). At most one or two such scenes per page.
+8. **Product or service list.** Instead of a grid of identical cards, a layout that stands out (tabbed colourful cards, a menu board, a reels wall). Clicking a card switches the stage to that product.
+9. **Story + real numbers.** A large serif heading, a short paragraph and three numbers (only ones with a source: founding year, Google rating, followers), plus a scrolling strip of giant outlined letters.
+10. **Dark footer.** On the left: address, phone (copied on click), Instagram, Google rating and buttons. On the right: an OpenStreetMap map (dark filter) with a pin showing the logo or profile photo and a pulsing ring. At the very bottom: the brand name in giant letters across the full width.
+11. **Mobile.** Product on top, text below; the panel is hidden and a fixed "Order" bar appears at the bottom of the screen; horizontal scroll scenes become cards swiped by hand.
 
-## Akış
+## Workflow
 
-1. **Bilgi topla (uydurma yok).** İşletme adı, logo, renkler, adres + koordinat, telefon/WhatsApp, Instagram, Google puanı ve yorum sayısı, ürünler ve fiyatlar. Kaynak: işletmenin sitesi, Google Haritalar (Chrome), Instagram profili. Bulunamayan fiyat, çalışma saati ya da iddia siteye konmaz; "salondan/şubeden teyit edin" yazılır. WhatsApp numarasını Instagram "İletişim"inden veya Haritalar'dan al ve hangisini kullandığını kullanıcıya söyle.
-2. **Görseller.**
-   - Ürün fotoğrafı varsa arka planı sil (rembg `isnet-general-use`), WebP'ye çevir, base64 göm.
-   - Yoksa Instagram/Haritalar fotoğrafları: meme yazısı olan kısımları kırp (genelde üst %65'i kullan).
-   - Harita: Claude'un tarayıcısında `tile.openstreetmap.org` sayfasını açıp z=17 karolarını aynı kökenden fetch et, koordinat ortada 1600×1000 WebP üret. Footer'a "Harita © OpenStreetMap katkıcıları" yaz.
-3. **Renk dünyalarını kur.** Her ürün için `bg`, `bg2`, `acc`, `deep` dört renk ve bir dev kelime. Markanın rengi en az bir dünyada görünsün.
-4. **"Vay be" anını seç.** İşletmenin zanaatından çıkar: tatlıcı → katların üst üste binmesi; kasap → et kesimi; berber → beş adımlık ziyaret; kafe → fincanın dolması. Tek sahne, sabitlenmiş bölüm + kaydırmaya bağlı ilerleme.
-5. **Kodla.** Tek HTML dosyası:
+1. **Gather information (never invent).** Business name, logo, colours, address + coordinates, phone/WhatsApp, Instagram, Google rating and review count, products and prices. Sources: the business's website, Google Maps (Chrome), the Instagram profile. Prices, opening hours or claims that cannot be found stay off the site; write "please confirm with the shop" instead. Take the WhatsApp number from the Instagram contact button or from Google Maps, and tell the user which one you used.
+2. **Images.**
+   - If there are product photos, remove the background (rembg `isnet-general-use`), convert to WebP and embed as base64.
+   - Otherwise use Instagram/Google Maps photos and crop away any meme captions (usually keep the top 65 %).
+   - Map: in Claude's browser, open a `tile.openstreetmap.org` page, fetch the z=17 tiles from the same origin and build a 1600×1000 WebP centred on the coordinates. Credit "Map © OpenStreetMap contributors" in the footer.
+3. **Build the colour worlds.** For each product: four colours (`bg`, `bg2`, `acc`, `deep`) and one giant word. The brand colour must appear in at least one world.
+4. **Choose the "wow" moment.** Derive it from the craft: dessert shop → layers stacking up; butcher → the cut; barber → a five-step visit; café → a cup filling. One scene, a pinned section with scroll-driven progress.
+5. **Code it.** A single HTML file:
    - GSAP 3.12.5 (cdnjs);
-   - Google Fonts: serif başlık + sans gövde (ör. Cormorant Garamond / Instrument Serif + Plus Jakarta Sans);
-   - görseller base64 WebP.
-   Hero CSS grid ile kurulur: `grid-template-rows: auto minmax(0,1fr) auto` (nav / ana alan / küçük resim şeridi) ve ana alan `minmax(250px,26vw) 1fr 280px`. Böylece hiçbir ekranda öğeler üst üste binmez. Panel ≤1180px'te gizlenir; ≤760px veya ≤1000px dikeyde mobil düzene geçilir.
-6. **Kontrol et (yayından önce, zorunlu).** Playwright ile 9 ekran: 1280×720, 1366×768, 1536×864, 1920×1080, 1024×700, 900×820, 768×1024, 390×844, 360×640. Her birinde:
-   - nav, sol blok, sahne, panel ve şerit birbirine binmiyor (yalnız sahne × süzülen nesneler normal);
-   - yatay taşma yok;
-   - konsol hatası yok.
-   Ekran görüntülerine bakarak kontrol et. Kaydırma sahnesini baştan sona kaydırıp son kartın göründüğünü doğrula. Framer/GSAP'in kendi scroll izleyicisi yerine gerekirse `window.scrollY` dinleyen kendi değerini kullan.
-7. **Yayınla ve teslim et.** Artifact olarak yayınla. İşletme henüz müşteri değilse footer'a "Tasarım önerisi: <tasarımcının adı ve iletişim bilgisi>" yaz; bilgileri kullanıcıdan al, beceriye kaydetme. Kullanıcıya iki üç cümleyle özetle; hangi bilgilerin teyitsiz kaldığını söyle.
+   - Google Fonts: a serif for headings + a sans for body text (e.g. Cormorant Garamond / Instrument Serif + Plus Jakarta Sans);
+   - images as base64 WebP.
+   Build the stage with CSS grid: `grid-template-rows: auto minmax(0,1fr) auto` (nav / main area / thumbnail strip) and a main area of `minmax(250px,26vw) 1fr 280px`, so nothing overlaps at any screen size. Hide the panel at ≤1180px; switch to the mobile layout at ≤760px or at ≤1000px in portrait.
+6. **Check (required, before publishing).** Use Playwright at 9 sizes: 1280×720, 1366×768, 1536×864, 1920×1080, 1024×700, 900×820, 768×1024, 390×844, 360×640. At each size check that:
+   - the nav, title block, stage, panel and strip do not overlap (only stage × floating objects is expected);
+   - there is no horizontal overflow;
+   - there are no console errors.
+   Look at the screenshots yourself. Scroll the scroll scene from start to end and confirm the last state is visible. If a library's own scroll tracker misbehaves, use your own value driven by `window.scrollY`.
+7. **Publish and hand over.** Publish the page. If the business is not yet a client, add "Design proposal: <designer's name and contact>" to the footer; ask the user for these details and do not store them in the skill. Summarise in two or three sentences and say which information is still unconfirmed.
 
-## Yapma
+## Don't
 
-- Sepet, ödeme formu, kart bilgisi.
-- Uydurma fiyat, saat, yorum, "en iyi" iddiası.
-- Eşit kartlardan oluşan sıkıcı ızgara; başlık üstünde küçük büyük harfli etiket kalabalığı.
-- Ürün yerine stok fotoğraf (işletmenin kendi görseli yoksa önce kullanıcıya sor).
-- Sayfa başına ikiden fazla sabitlenmiş kaydırma sahnesi; hareketli öğelerde `filter: blur`.
-- Mesaj göndermek: siteyle birlikte işletmeye yazılacak mesaj her zaman önce kullanıcıya ekran görüntüsüyle gösterilir.
+- A cart, a payment form or card details.
+- Invented prices, hours, reviews or "the best" claims.
+- A dull grid of identical cards; crowds of small uppercase labels above headings.
+- Stock photos instead of the product (if the business has no images of its own, ask the user first).
+- More than two pinned scroll scenes per page; `filter: blur` on moving elements.
+- Sending messages: any message to the business that goes with the site is always shown to the user as a screenshot first.

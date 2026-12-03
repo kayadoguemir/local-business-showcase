@@ -1,17 +1,14 @@
 # local-business-showcase
 
-A Claude skill for one-file showcase websites for local businesses.
+A Claude skill that builds one-file showcase websites for local businesses (bakeries, cafés, butchers, boutiques, barbers): a swipeable product stage where every product has its own colour world, ordering through a pre-written WhatsApp message, a single scroll-driven "wow" scene and a dark footer with a map.
 
-Yerel işletmeler (tatlıcı, kafe, kasap, butik, berber) için tek dosyalık, imza tarzında site üreten Claude becerisi:
-kaydırmalı ürün vitrini, her ürüne özel renk dünyası, WhatsApp'tan sipariş, tek bir kaydırma sahnesi ve haritalı koyu footer.
+## Install
 
-## Kurulum
+- **Claude (claude.ai / desktop):** zip this folder, then Customize → Skills → + → Upload a skill.
+- **Claude Code:** `git clone https://github.com/kayadoguemir/local-business-showcase ~/.claude/skills/local-business-showcase`
 
-- **Claude (claude.ai / masaüstü):** bu klasörü ZIP yapıp Özelleştir → Beceriler → + → Beceri yükle.
-- **Claude Code:** `git clone <bu depo> ~/.claude/skills/local-business-showcase`
+## Works well for
 
-## Örnek türler
+Dessert shops · shake bars · butchers · barbers · cafés
 
-Tatlıcı · shake bar · kasap · berber · kafe
-
-Hazırlayan: Doğu Emir Kaya
+Made by Doğu Emir Kaya
