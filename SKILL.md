@@ -1,6 +1,6 @@
 ---
 name: local-business-showcase
-description: Builds a one-file showcase website for a local business (bakery, café, butcher, boutique, barber): a swipeable product stage, WhatsApp ordering and a dark footer with a map.
+description: "Builds a one-file showcase website for a local business (bakery, café, butcher, boutique, barber): a swipeable product stage, WhatsApp ordering and a dark footer with a map."
 ---
 
 # Local business showcase
